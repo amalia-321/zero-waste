@@ -1,0 +1,15 @@
+const qs=[
+{q:"Kulit pisang termasuk?",a:["Organik","Anorganik","B3","Residu"],c:0},
+{q:"Baterai bekas termasuk?",a:["Organik","Anorganik biasa","B3","Kompos"],c:2},
+{q:"Botol plastik bersih termasuk?",a:["Organik","Anorganik","B3","Sisa makanan"],c:1},
+{q:"Membawa tumbler adalah contoh?",a:["Reduce","Membakar","Membuang","Menambah"],c:0},
+{q:"Tujuan pemilahan sampah?",a:["Menambah sampah","Memudahkan pengelolaan","Mencampur","Membakar"],c:1}];
+let n=0,score=0;const quiz=document.getElementById("quiz");
+function render(){if(n===qs.length){quiz.innerHTML=`<h3>🎉 Kuis selesai!</h3><p>Skor kamu <b>${score}/${qs.length}</b>.</p><button class="btn" onclick="restart()">Ulangi Kuis</button>`;return}let x=qs[n];quiz.innerHTML=`<h3>${n+1}. ${x.q}</h3>${x.a.map((v,i)=>`<button class="answer" data-i="${i}">${v}</button>`).join("")}<small>Soal ${n+1} dari ${qs.length}</small>`;document.querySelectorAll(".answer").forEach(b=>b.onclick=()=>pick(+b.dataset.i))}function pick(i){let c=qs[n].c;document.querySelectorAll(".answer").forEach((b,j)=>{b.disabled=true;if(j===c)b.classList.add("correct");if(j===i&&i!==c)b.classList.add("wrong")});if(i===c)score++;setTimeout(()=>{n++;render()},650)}function restart(){n=0;score=0;render()}render();
+
+const topics={zero:["Apa itu Zero Waste?","Pendekatan untuk mengurangi timbulan sampah dengan mengutamakan pencegahan, penggunaan kembali, dan pengelolaan sumber daya."],jenis:["Jenis Sampah","Organik: sisa makanan dan daun. Anorganik: plastik, kertas, kaca, dan logam. B3: bahan yang memiliki sifat berbahaya seperti baterai."],"3r":["Konsep 3R","Reduce berarti mengurangi. Reuse menggunakan kembali. Recycle mendaur ulang material yang sesuai."],tips:["Tips Harian","Bawa tumbler, gunakan tas belanja, pilih kemasan minimal, gunakan kembali wadah, dan pilah sampah dari rumah."]};
+const modal=document.getElementById("modal");document.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{document.getElementById("mt").textContent=topics[b.dataset.topic][0];document.getElementById("mx").textContent=topics[b.dataset.topic][1];modal.classList.add("show")});document.getElementById("close").onclick=()=>modal.classList.remove("show");
+
+document.getElementById("menu").onclick=()=>document.getElementById("nav").classList.toggle("open");
+document.querySelectorAll("[data-n]").forEach(e=>{let target=+e.dataset.n,x=0,t=setInterval(()=>{x=Math.min(target,x+Math.ceil(target/30));e.textContent=x;if(x>=target)clearInterval(t)},25)});
+document.getElementById("url").textContent=location.href;document.getElementById("copy").onclick=async()=>{try{await navigator.clipboard.writeText(location.href);document.getElementById("copy").textContent="Tersalin ✓";setTimeout(()=>document.getElementById("copy").textContent="Salin Link",1500)}catch{alert("Salin URL dari address bar.")}};

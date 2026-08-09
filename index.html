@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero Waste | Edukasi</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#home">🌿 ZERO WASTE</a>
+<button id="menu">☰</button>
+<nav id="nav"><a href="#home">Beranda</a><a href="#edukasi">Edukasi</a><a href="#dashboard">Dashboard</a><a href="#kuis">Kuis</a><a href="#qr">QR Code</a><a href="#tentang">Tentang</a></nav>
+</div></header>
+
+<main>
+<section id="home" class="hero"><div class="hero-text">
+<span class="badge">♻️ Media Edukasi Lingkungan</span>
+<h1>Langkah kecil,<br><span>dampak besar.</span></h1>
+<p>Pelajari cara mengurangi, memilah, dan mengelola sampah melalui materi sederhana yang dapat diterapkan setiap hari.</p>
+<a class="btn" href="#edukasi">Mulai Belajar</a> <a class="btn outline" href="#kuis">Coba Kuis</a>
+</div><div class="hero-art">🌍<small>Kurangi sampah hari ini 🌱</small></div></section>
+
+<section id="edukasi"><div class="heading"><small>MATERI</small><h2>Belajar Zero Waste</h2><p>Kenali dasar-dasar pengelolaan sampah.</p></div>
+<div class="cards">
+<article><b>🍃</b><h3>Apa itu Zero Waste?</h3><p>Memahami cara mengurangi timbulan sampah.</p><button data-topic="zero">Baca materi →</button></article>
+<article><b>🗑️</b><h3>Jenis Sampah</h3><p>Kenali organik, anorganik, B3, dan contohnya.</p><button data-topic="jenis">Baca materi →</button></article>
+<article><b>♻️</b><h3>Konsep 3R</h3><p>Reduce, Reuse, dan Recycle untuk kehidupan sehari-hari.</p><button data-topic="3r">Baca materi →</button></article>
+<article><b>💡</b><h3>Tips Harian</h3><p>Kebiasaan kecil untuk mengurangi sampah.</p><button data-topic="tips">Baca materi →</button></article>
+</div></section>
+
+<section id="dashboard" class="alt"><div class="heading"><small>DASHBOARD</small><h2>Statistik Edukasi</h2><p>Contoh data yang bisa diganti dengan data KKN.</p></div>
+<div class="stats"><div><span>👥</span><strong data-n="128">0</strong><small>Peserta edukasi</small></div><div><span>♻️</span><strong data-n="76">0</strong><small>Peserta memilah</small></div><div><span>🧺</span><strong data-n="42">0</strong><small>Kegiatan</small></div><div><span>📱</span><strong data-n="215">0</strong><small>Scan QR</small></div></div>
+<div class="panel"><h3>Progress Edukasi</h3><label>Pemilahan <b>80%</b></label><div class="bar"><i style="width:80%"></i></div><label>Reduce <b>65%</b></label><div class="bar"><i style="width:65%"></i></div><label>Reuse <b>72%</b></label><div class="bar"><i style="width:72%"></i></div><label>Recycle <b>58%</b></label><div class="bar"><i style="width:58%"></i></div></div></section>
+
+<section id="kuis"><div class="heading"><small>INTERAKTIF</small><h2>Kuis Pilah Sampah</h2><p>Uji pemahamanmu.</p></div><div id="quiz" class="quiz">
+  <div class="quiz-progress"><span id="quizProgress">Soal 1 dari 5</span></div>
+  <h3 id="quizQuestion">Kulit pisang termasuk?</h3>
+  <div id="quizAnswers" class="quiz-answers">
+    <button class="answer" data-index="0">A. Organik</button>
+    <button class="answer" data-index="1">B. Anorganik</button>
+    <button class="answer" data-index="2">C. B3</button>
+    <button class="answer" data-index="3">D. Residu</button>
+  </div>
+  <p id="quizFeedback" class="quiz-feedback"></p>
+  <button id="nextQuestion" class="btn" style="display:none">Soal Berikutnya →</button>
+</div></section>
+
+<section id="qr" class="alt"><div class="qr-layout"><div><small>AKSES CEPAT</small><h2>QR Code Edukasi</h2><p>Gunakan halaman ini sebagai tujuan QR Code setelah website di-host di GitHub Pages.</p><div class="url"><span id="url"></span><button id="copy" class="btn">Salin Link</button></div></div><div class="fakeqr">QR<br><small>SCAN</small></div></div></section>
+
+<section id="tentang"><div class="about"><small>TENTANG</small><h2>Website Edukasi Zero Waste</h2><p>Template untuk mahasiswa, KKN, sekolah, komunitas, dan edukasi masyarakat. Konten dan data dapat disesuaikan.</p><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div></section>
+</main>
+
+<footer>🌿 <b>ZERO WASTE</b><p>Langkah kecil untuk bumi yang lebih baik.</p><small>© 2026 Zero Waste Edukasi • Template KKN</small></footer>
+<div id="modal" class="modal"><div><button id="close">×</button><h2 id="mt"></h2><p id="mx"></p></div></div>
+<script src="script.js"></script>
+</body></html>
